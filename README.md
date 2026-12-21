@@ -37,8 +37,7 @@ I use Claude Code as my coding assistant. I am looking for a junior, remote AI e
 
 <img src="./cards/cat-apps.svg" width="100%" alt="Featured apps" />
 
-<a href="https://github.com/asherfarooq9-gif/smartride-nemt"><img src="./cards/repo-smartride-nemt.svg" width="32.5%" alt="smartride-nemt: AI medical transport platform" /></a>
-<a href="https://github.com/asherfarooq9-gif/windows-notch"><img src="./cards/repo-windows-notch.svg" width="32.5%" alt="windows-notch: Dynamic Island style notch for Windows" /></a>
+<a href="https://github.com/asherfarooq9-gif/notchy-releases"><img src="./cards/repo-notchy-releases.svg" width="32.5%" alt="notchy-releases: Notchy, a Dynamic Island style notch for Windows, with downloads" /></a>
 
 <img src="./cards/graph.svg" width="100%" alt="Contribution graph, last year" />
 <img src="./cards/activity.svg" width="100%" alt="Contributions per month" />

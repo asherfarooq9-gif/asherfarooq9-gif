@@ -93,9 +93,9 @@ CATS = [
   ("urdu-english-text-classifier", "Urdu and English headline", "topic classifier. Toy data.", "scikit-learn"),
   ("llm-lora-finetune", "LoRA fine-tuning pipeline,", "Colab notebook included.", "PEFT · TRL")]),
  ("apps", "02", "FEATURED APPS", RED, [
-  ("smartride-nemt", "AI medical transport platform.", "Flutter, FastAPI, ML models.", "Dart"),
-  # Add when repo exists: ("VitaFit", "Line one.", "Line two.", "Stack"),
-  ("windows-notch", "Dynamic Island style notch", "for Windows. Voice assistant.", "Electron")]),
+  # Only link repos that are public. Add smartride-nemt back once that repo is public:
+  # ("smartride-nemt", "AI medical transport platform.", "Flutter, FastAPI, ML models.", "Dart"),
+  ("notchy-releases", "Notchy: Dynamic Island style", "notch for Windows. Downloads.", "Electron")]),
 ]
 rp = "@keyframes rs{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}.r{opacity:0;animation:rs .7s ease forwards}"
 def slug(n): return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
