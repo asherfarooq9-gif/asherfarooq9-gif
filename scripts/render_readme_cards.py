@@ -92,7 +92,18 @@ CATS = [
   ("ocr-document-extractor", "Invoice OCR with arithmetic", "checks. Synthetic data.", "Tesseract · OpenCV"),
   ("voice-ai-agent", "Voice agent: barge-in, safe", "booking. Simulated latency.", "FastAPI · WebSocket"),
   ("urdu-english-text-classifier", "Urdu and English headline", "topic classifier. Toy data.", "scikit-learn"),
-  ("llm-lora-finetune", "LoRA fine-tuning pipeline,", "Colab notebook included.", "PEFT · TRL")]),
+  ("llm-lora-finetune", "LoRA fine-tuning pipeline,", "Colab notebook included.", "PEFT · TRL"),
+  ('graph-rag-knowledge-assistant', 'Knowledge graph and vector', 'retrieval with citations.', 'NetworkX · RAG'),
+  ('text-to-sql-agent', 'Natural language to SQL,', 'with read-only guards.', 'SQLite · SQLGlot'),
+  ('pii-guardrails-service', 'PII redaction and prompt', 'and output checks.', 'FastAPI · Guardrails'),
+  ('llm-gateway-proxy', 'Rate limits, caching, cost', 'tracking and fallback.', 'FastAPI · LLM'),
+  ('structured-extraction-pipeline', 'Invoice extraction with', 'validated JSON and evidence.', 'Pydantic · LLM'),
+  ('semantic-cache-llm', 'Embedding-based response', 'cache with scoped keys.', 'Python · Embeddings'),
+  ('recommender-system', 'Content and collaborative', 'ranking with offline metrics.', 'Python · Ranking'),
+  ('time-series-forecasting-api', 'Forecasts and rolling', 'backtests through an API.', 'FastAPI · Forecasting'),
+  ('support-ticket-triage-llm', 'Classify, route and', 'summarize support tickets.', 'Python · LLM'),
+  ('streamlit-analytics-dashboard', 'Filter and compare MLflow', 'runs in a dashboard.', 'Streamlit · MLflow'),
+  ('n8n-ai-automation-flows', 'Lead intake, summary and', 'internal email workflows.', 'n8n · Automation')]),
  ("apps", "02", "FEATURED APPS", RED, [
   # Only link repos that are public. Add smartride-nemt back once that repo is public:
   # ("smartride-nemt", "AI medical transport platform.", "Flutter, FastAPI, ML models.", "Dart"),
@@ -103,6 +114,7 @@ def slug(n): return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 def esc(t): return t.replace("&", "&amp;")
 k = 0
 for cid, num, title, c, items in CATS:
+    if cid == "apps": k = 9
     cnt = len(items)
     hd = (f'<rect width="{W}" height="64" rx="14" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'
           f'<rect x="24" y="26" width="12" height="12" rx="3" fill="{c}"/>'
@@ -113,7 +125,7 @@ for cid, num, title, c, items in CATS:
         nm = n if len(n) <= 28 else n[:27] + "…"
         b = (f'<g class="r" style="animation-delay:{1.6+k*.12:.2f}s"><rect x="1" y="1" width="{TW-2}" height="118" rx="14" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'
              f'<rect x="24" y="26" width="10" height="10" rx="2" fill="{c}"/>'
-             f'<text x="42" y="36" font-size="14" font-weight="700" fill="{INK}">{esc(nm)}</text>'
+             f'<text x="42" y="36" font-size="{11 if cid == "ai" and k >= 9 and len(n) > 24 else 14}" font-weight="700" fill="{INK}">{esc(nm)}</text>'
              f'<text x="24" y="62" font-size="13" fill="{MUTE}">{esc(d1)}</text>'
              f'<text x="24" y="80" font-size="13" fill="{MUTE}">{esc(d2)}</text>'
              f'<text x="24" y="104" font-size="12" font-weight="700" fill="{INK}">{esc(tech)}</text>'

@@ -47,6 +47,21 @@ No fake numbers. No "production ready" stickers. If a result comes from toy data
 <a href="https://github.com/asherfarooq9-gif/urdu-english-text-classifier"><img src="./cards/repo-urdu-english-text-classifier.svg" width="32.5%" alt="urdu-english-text-classifier: Urdu and English headline topic classifier on toy data" /></a>
 <a href="https://github.com/asherfarooq9-gif/llm-lora-finetune"><img src="./cards/repo-llm-lora-finetune.svg" width="32.5%" alt="llm-lora-finetune: LoRA fine-tuning pipeline with a Colab notebook" /></a>
 
+<a href="https://github.com/asherfarooq9-gif/graph-rag-knowledge-assistant"><img src="./cards/repo-graph-rag-knowledge-assistant.svg" width="32.5%" alt="graph-rag-knowledge-assistant: Graph and vector retrieval with cited excerpts." /></a>
+<a href="https://github.com/asherfarooq9-gif/text-to-sql-agent"><img src="./cards/repo-text-to-sql-agent.svg" width="32.5%" alt="text-to-sql-agent: Plans read-only SQL against an exposed SQLite schema." /></a>
+<a href="https://github.com/asherfarooq9-gif/pii-guardrails-service"><img src="./cards/repo-pii-guardrails-service.svg" width="32.5%" alt="pii-guardrails-service: Screens prompts and model outputs and redacts supported PII." /></a>
+
+<a href="https://github.com/asherfarooq9-gif/llm-gateway-proxy"><img src="./cards/repo-llm-gateway-proxy.svg" width="32.5%" alt="llm-gateway-proxy: Routes model requests with caching and provider fallback." /></a>
+<a href="https://github.com/asherfarooq9-gif/structured-extraction-pipeline"><img src="./cards/repo-structured-extraction-pipeline.svg" width="32.5%" alt="structured-extraction-pipeline: Extracts invoice fields and checks source evidence." /></a>
+<a href="https://github.com/asherfarooq9-gif/semantic-cache-llm"><img src="./cards/repo-semantic-cache-llm.svg" width="32.5%" alt="semantic-cache-llm: Caches responses by exact and semantic similarity." /></a>
+
+<a href="https://github.com/asherfarooq9-gif/recommender-system"><img src="./cards/repo-recommender-system.svg" width="32.5%" alt="recommender-system: Combines content and collaborative ranking." /></a>
+<a href="https://github.com/asherfarooq9-gif/time-series-forecasting-api"><img src="./cards/repo-time-series-forecasting-api.svg" width="32.5%" alt="time-series-forecasting-api: Serves baseline forecasts and rolling backtests." /></a>
+<a href="https://github.com/asherfarooq9-gif/support-ticket-triage-llm"><img src="./cards/repo-support-ticket-triage-llm.svg" width="32.5%" alt="support-ticket-triage-llm: Classifies tickets and routes uncertain cases for review." /></a>
+
+<a href="https://github.com/asherfarooq9-gif/streamlit-analytics-dashboard"><img src="./cards/repo-streamlit-analytics-dashboard.svg" width="32.5%" alt="streamlit-analytics-dashboard: Displays and compares metrics from MLflow CSV exports." /></a>
+<a href="https://github.com/asherfarooq9-gif/n8n-ai-automation-flows"><img src="./cards/repo-n8n-ai-automation-flows.svg" width="32.5%" alt="n8n-ai-automation-flows: Accepts leads and prepares an internal email notification." /></a>
+
 <a href="https://github.com/asherfarooq9-gif?tab=repositories"><img src="./cards/repo-more.svg" width="32.5%" alt="All repositories" /></a>
 
 <details>
@@ -65,6 +80,17 @@ No fake numbers. No "production ready" stickers. If a result comes from toy data
 | [voice-ai-agent](https://github.com/asherfarooq9-gif/voice-ai-agent) | A voice agent you can interrupt. Booking needs a spoken yes. | Fake speech and language models. The speed numbers are simulated. |
 | [urdu-english-text-classifier](https://github.com/asherfarooq9-gif/urdu-english-text-classifier) | Sorts Urdu and English headlines by topic. | Toy dataset only. A guide shows how to use real data. |
 | [llm-lora-finetune](https://github.com/asherfarooq9-gif/llm-lora-finetune) | A pipeline to fine tune a language model with LoRA. | Tested on a tiny random model. No real model trained yet. |
+| [graph-rag-knowledge-assistant](https://github.com/asherfarooq9-gif/graph-rag-knowledge-assistant) | Graph and vector retrieval with cited excerpts. | Offline extractive demo and a small synthetic evaluation. |
+| [text-to-sql-agent](https://github.com/asherfarooq9-gif/text-to-sql-agent) | Plans read-only SQL against an exposed SQLite schema. | Offline planner and mocked live-provider tests. |
+| [pii-guardrails-service](https://github.com/asherfarooq9-gif/pii-guardrails-service) | Screens prompts and model outputs and redacts supported PII. | Rule-based checks have documented coverage limits. |
+| [llm-gateway-proxy](https://github.com/asherfarooq9-gif/llm-gateway-proxy) | Routes model requests with caching and provider fallback. | Offline fakes and mocked providers. State is process-local. |
+| [structured-extraction-pipeline](https://github.com/asherfarooq9-gif/structured-extraction-pipeline) | Extracts invoice fields and checks source evidence. | Synthetic invoices and mocked provider tests. |
+| [semantic-cache-llm](https://github.com/asherfarooq9-gif/semantic-cache-llm) | Caches responses by exact and semantic similarity. | Deterministic offline embedding demo. Cache is process-local. |
+| [recommender-system](https://github.com/asherfarooq9-gif/recommender-system) | Combines content and collaborative ranking. | Evaluated on synthetic interaction data. |
+| [time-series-forecasting-api](https://github.com/asherfarooq9-gif/time-series-forecasting-api) | Serves baseline forecasts and rolling backtests. | Examples and backtest measurements use synthetic data. |
+| [support-ticket-triage-llm](https://github.com/asherfarooq9-gif/support-ticket-triage-llm) | Classifies tickets and routes uncertain cases for review. | Synthetic evaluation and mocked model provider. |
+| [streamlit-analytics-dashboard](https://github.com/asherfarooq9-gif/streamlit-analytics-dashboard) | Displays and compares metrics from MLflow CSV exports. | Bundled data is synthetic. Real Project 4 results can be uploaded. |
+| [n8n-ai-automation-flows](https://github.com/asherfarooq9-gif/n8n-ai-automation-flows) | Accepts leads and prepares an internal email notification. | Offline preview tested. Live credentials and delivery are not verified. |
 
 </details>
 
