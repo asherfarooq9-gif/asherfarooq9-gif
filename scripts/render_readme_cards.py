@@ -29,9 +29,9 @@ rise = "@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;tra
 hero = (f'<rect width="{W}" height="230" rx="14" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'
  f'<text x="40" y="52" font-size="13" letter-spacing="3" fill="{MUTE}" class="u" style="animation-delay:.1s">HELLO, I AM</text>'
  f'<text x="40" y="128" class="s u" font-size="76" fill="{INK}" style="animation-delay:.3s">Asher <tspan fill="{BLUE}">Farooq</tspan></text>'
- f'<text x="40" y="170" font-size="18" fill="{INK}" class="u" style="animation-delay:.7s">BSAI student. AI engineer in the making.</text>'
+ f'<text x="40" y="170" font-size="18" fill="{INK}" class="u" style="animation-delay:.7s">BSAI student building tested, honestly documented AI systems.</text>'
  f'<circle cx="46" cy="198" r="5" fill="{RED}"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>'
- f'<text x="60" y="203" font-size="14" fill="{MUTE}" class="u" style="animation-delay:1s">Rawalpindi, Pakistan</text>')
+ f'<text x="60" y="203" font-size="14" fill="{MUTE}" class="u" style="animation-delay:1s">Rawalpindi, Pakistan  ·  Open to remote AI engineering roles</text>')
 save("hero", wrap(W, 230, hero, rise))
 
 # blue graph
@@ -83,7 +83,16 @@ print("ok", total, streak, active)
 import re
 U = "https://github.com/asherfarooq9-gif/"
 CATS = [
- ("apps", "01", "FEATURED APPS", BLUE, [
+ ("ai", "01", "AI ENGINEERING", BLUE, [
+  ("rag-docqa-fastapi", "Document Q&A with citations.", "Hybrid search, auth, tests.", "FastAPI · RAG"),
+  ("multi-agent-langgraph-mcp", "Multi-agent workflow, human", "approval gate, MCP tools.", "LangGraph · MCP"),
+  ("rag-eval-harness", "Tests RAG systems: metrics,", "statistics, CI quality gate.", "Python · Evaluation"),
+  ("ml-pipeline-mlflow-fastapi", "Credit-risk ML pipeline,", "MLflow, drift check, API.", "XGBoost · MLflow"),
+  ("ocr-document-extractor", "Invoice OCR with arithmetic", "checks. Synthetic data.", "Tesseract · OpenCV"),
+  ("voice-ai-agent", "Voice agent: barge-in, safe", "booking. Simulated latency.", "FastAPI · WebSocket"),
+  ("urdu-english-text-classifier", "Urdu and English headline", "topic classifier. Toy data.", "scikit-learn"),
+  ("llm-lora-finetune", "LoRA fine-tuning pipeline,", "Colab notebook included.", "PEFT · TRL")]),
+ ("apps", "02", "FEATURED APPS", RED, [
   ("smartride-nemt", "AI medical transport platform.", "Flutter, FastAPI, ML models.", "Dart"),
   # Add when repo exists: ("VitaFit", "Line one.", "Line two.", "Stack"),
   ("windows-notch", "Dynamic Island style notch", "for Windows. Voice assistant.", "Electron")]),
@@ -100,7 +109,7 @@ for cid, num, title, c, items in CATS:
           f'<text x="{W-24}" y="38" font-size="13" letter-spacing="2" text-anchor="end" fill="{MUTE}">{num} · {cnt} PROJECT{"S" if cnt>1 else ""}</text>')
     save("cat-" + cid, wrap(W, 64, hd, rp.replace(".r{", ".rr{")))
     for n, d1, d2, tech in items:
-        nm = n if len(n) <= 26 else n[:25] + "…"
+        nm = n if len(n) <= 28 else n[:27] + "…"
         b = (f'<g class="r" style="animation-delay:{1.6+k*.12:.2f}s"><rect x="1" y="1" width="{TW-2}" height="118" rx="14" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'
              f'<rect x="24" y="26" width="10" height="10" rx="2" fill="{c}"/>'
              f'<text x="42" y="36" font-size="14" font-weight="700" fill="{INK}">{esc(nm)}</text>'
@@ -116,7 +125,7 @@ mb = (f'<g class="r" style="animation-delay:2.4s"><rect x="1" y="1" width="{TW-2
 save("repo-more", wrap(TW, 120, mb, rp))
 
 # tech stack strip
-stack = ["Python", "LangChain", "LangGraph", "FastAPI", "ChromaDB", "PyTorch", "Flutter", "Next.js", "React", "TypeScript", "Electron", "Docker"]
+stack = ["Python", "LangGraph", "MCP", "RAG", "FastAPI", "scikit-learn", "XGBoost", "MLflow", "PyTorch", "Hugging Face", "pytest", "Docker", "GitHub Actions", "LangChain", "ChromaDB", "Flutter", "Next.js", "React", "TypeScript", "Electron"]
 chips = ""; x = 30; y = 46
 for t in stack:
     w = 16 + len(t) * 8
