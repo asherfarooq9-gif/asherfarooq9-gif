@@ -84,6 +84,7 @@ import re
 U = "https://github.com/asherfarooq9-gif/"
 CATS = [
  ("ai", "01", "AI ENGINEERING", BLUE, [
+  ("fde-support-resolution-agent", "Support agent with human", "approval, audit log, dashboard.", "FastAPI · MCP · React"),
   ("rag-docqa-fastapi", "Document Q&A with citations.", "Hybrid search, auth, tests.", "FastAPI · RAG"),
   ("multi-agent-langgraph-mcp", "Multi-agent workflow, human", "approval gate, MCP tools.", "LangGraph · MCP"),
   ("rag-eval-harness", "Tests RAG systems: metrics,", "statistics, CI quality gate.", "Python · Evaluation"),

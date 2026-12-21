@@ -35,16 +35,18 @@ No fake numbers. No "production ready" stickers. If a result comes from toy data
 
 <img src="./cards/cat-ai.svg" width="100%" alt="AI engineering projects" />
 
+<a href="https://github.com/asherfarooq9-gif/fde-support-resolution-agent"><img src="./cards/repo-fde-support-resolution-agent.svg" width="32.5%" alt="fde-support-resolution-agent: support ticket agent where a human approves every refund, with audit log and dashboard" /></a>
 <a href="https://github.com/asherfarooq9-gif/rag-docqa-fastapi"><img src="./cards/repo-rag-docqa-fastapi.svg" width="32.5%" alt="rag-docqa-fastapi: document Q&A with citations, hybrid search, auth and tests" /></a>
 <a href="https://github.com/asherfarooq9-gif/multi-agent-langgraph-mcp"><img src="./cards/repo-multi-agent-langgraph-mcp.svg" width="32.5%" alt="multi-agent-langgraph-mcp: multi-agent workflow with a human approval gate and MCP tools" /></a>
-<a href="https://github.com/asherfarooq9-gif/rag-eval-harness"><img src="./cards/repo-rag-eval-harness.svg" width="32.5%" alt="rag-eval-harness: metrics, statistics and a CI quality gate for RAG systems" /></a>
 
+<a href="https://github.com/asherfarooq9-gif/rag-eval-harness"><img src="./cards/repo-rag-eval-harness.svg" width="32.5%" alt="rag-eval-harness: metrics, statistics and a CI quality gate for RAG systems" /></a>
 <a href="https://github.com/asherfarooq9-gif/ml-pipeline-mlflow-fastapi"><img src="./cards/repo-ml-pipeline-mlflow-fastapi.svg" width="32.5%" alt="ml-pipeline-mlflow-fastapi: credit-risk ML pipeline with MLflow, drift check and an API" /></a>
 <a href="https://github.com/asherfarooq9-gif/ocr-document-extractor"><img src="./cards/repo-ocr-document-extractor.svg" width="32.5%" alt="ocr-document-extractor: invoice OCR with arithmetic checks, evaluated on synthetic data" /></a>
-<a href="https://github.com/asherfarooq9-gif/voice-ai-agent"><img src="./cards/repo-voice-ai-agent.svg" width="32.5%" alt="voice-ai-agent: voice agent with barge-in and safe booking, simulated latency" /></a>
 
+<a href="https://github.com/asherfarooq9-gif/voice-ai-agent"><img src="./cards/repo-voice-ai-agent.svg" width="32.5%" alt="voice-ai-agent: voice agent with barge-in and safe booking, simulated latency" /></a>
 <a href="https://github.com/asherfarooq9-gif/urdu-english-text-classifier"><img src="./cards/repo-urdu-english-text-classifier.svg" width="32.5%" alt="urdu-english-text-classifier: Urdu and English headline topic classifier on toy data" /></a>
 <a href="https://github.com/asherfarooq9-gif/llm-lora-finetune"><img src="./cards/repo-llm-lora-finetune.svg" width="32.5%" alt="llm-lora-finetune: LoRA fine-tuning pipeline with a Colab notebook" /></a>
+
 <a href="https://github.com/asherfarooq9-gif?tab=repositories"><img src="./cards/repo-more.svg" width="32.5%" alt="All repositories" /></a>
 
 <details>
@@ -54,6 +56,7 @@ No fake numbers. No "production ready" stickers. If a result comes from toy data
 
 | Project | In plain words | Honest status |
 |---|---|---|
+| [fde-support-resolution-agent](https://github.com/asherfarooq9-gif/fde-support-resolution-agent) | A support agent for a fictional shop. It reads a refund ticket, checks the order and the rules, and proposes an answer. A human must approve before any money moves. Has an audit log and a review dashboard. | All data is made up. The AI step is a scripted stand in, so quality is not proven. Tests and CI pass. Never run on a real cloud. |
 | [rag-docqa-fastapi](https://github.com/asherfarooq9-gif/rag-docqa-fastapi) | Upload documents. Ask questions. Get answers with citations, or a clear "I don't know". | Tested offline with a fake model. The real OpenAI and Anthropic paths are written but not run yet. |
 | [multi-agent-langgraph-mcp](https://github.com/asherfarooq9-gif/multi-agent-langgraph-mcp) | A team of AI agents. A planner, some workers and a reviewer. One action writes data, and a human must approve it. | Tested with a scripted model, including attack and failure cases. Real models not run yet. |
 | [rag-eval-harness](https://github.com/asherfarooq9-gif/rag-eval-harness) | A report card for RAG systems. It scores them and fails the build if quality drops. | Measured on a 30 question set. The AI judge part is not tested on a live model. |
