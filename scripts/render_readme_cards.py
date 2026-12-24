@@ -83,7 +83,13 @@ print("ok", total, streak, active)
 import re
 U = "https://github.com/asherfarooq9-gif/"
 CATS = [
- ("ai", "01", "AI ENGINEERING", BLUE, [
+ ("systems", "01", "DATA, ML AND AUTOMATION SYSTEMS", BLUE, [
+  ("durable-invoice-automation", "Invoice approval and payment", "that survives crashes.", "Temporal · FastAPI"),
+  ("fraud-stream-platform", "Scores card payments live.", "Crash tested in CI.", "Kafka · Redis · XGBoost"),
+  ("agent-flight-recorder", "Records AI agent runs and", "blocks worse releases.", "OpenTelemetry · React"),
+  ("model-canary-platform", "Tries a new model on a few", "users, then keeps or undoes it.", "Kubernetes · Helm"),
+  ("lakehouse-feature-pipeline", "Messy sales data to checked", "tables and ML features.", "Airflow · Spark · dbt")]),
+ ("ai", "02", "AI ENGINEERING", BLUE, [
   ("fde-support-resolution-agent", "Support agent with human", "approval, audit log, dashboard.", "FastAPI · MCP · React"),
   ("rag-docqa-fastapi", "Document Q&A with citations.", "Hybrid search, auth, tests.", "FastAPI · RAG"),
   ("multi-agent-langgraph-mcp", "Multi-agent workflow, human", "approval gate, MCP tools.", "LangGraph · MCP"),
@@ -104,7 +110,7 @@ CATS = [
   ('support-ticket-triage-llm', 'Classify, route and', 'summarize support tickets.', 'Python · LLM'),
   ('streamlit-analytics-dashboard', 'Filter and compare MLflow', 'runs in a dashboard.', 'Streamlit · MLflow'),
   ('n8n-ai-automation-flows', 'Lead intake, summary and', 'internal email workflows.', 'n8n · Automation')]),
- ("apps", "02", "FEATURED APPS", RED, [
+ ("apps", "03", "FEATURED APPS", RED, [
   # Only link repos that are public. Add smartride-nemt back once that repo is public:
   # ("smartride-nemt", "AI medical transport platform.", "Flutter, FastAPI, ML models.", "Dart"),
   ("notchy-releases", "Notchy: Dynamic Island style", "notch for Windows. Downloads.", "Electron")]),
@@ -114,6 +120,7 @@ def slug(n): return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 def esc(t): return t.replace("&", "&amp;")
 k = 0
 for cid, num, title, c, items in CATS:
+    if cid == "ai": k = 0
     if cid == "apps": k = 9
     cnt = len(items)
     hd = (f'<rect width="{W}" height="64" rx="14" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'

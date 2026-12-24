@@ -33,6 +33,15 @@ No fake numbers. No "production ready" stickers. If a result comes from toy data
 
 ## Things I built
 
+<img src="./cards/cat-systems.svg" width="100%" alt="Data, ML and automation systems" />
+
+<a href="https://github.com/asherfarooq9-gif/durable-invoice-automation"><img src="./cards/repo-durable-invoice-automation.svg" width="32.5%" alt="durable-invoice-automation: invoice approval and payment that survives worker crashes, synthetic data" /></a>
+<a href="https://github.com/asherfarooq9-gif/fraud-stream-platform"><img src="./cards/repo-fraud-stream-platform.svg" width="32.5%" alt="fraud-stream-platform: real-time card payment fraud scoring, crash tested in CI" /></a>
+<a href="https://github.com/asherfarooq9-gif/agent-flight-recorder"><img src="./cards/repo-agent-flight-recorder.svg" width="32.5%" alt="agent-flight-recorder: records AI agent runs and blocks a release when the new version is worse" /></a>
+
+<a href="https://github.com/asherfarooq9-gif/model-canary-platform"><img src="./cards/repo-model-canary-platform.svg" width="32.5%" alt="model-canary-platform: releases an ML model to a few users first, then promotes it or rolls it back" /></a>
+<a href="https://github.com/asherfarooq9-gif/lakehouse-feature-pipeline"><img src="./cards/repo-lakehouse-feature-pipeline.svg" width="32.5%" alt="lakehouse-feature-pipeline: turns messy retail sales into checked tables and ML features" /></a>
+
 <img src="./cards/cat-ai.svg" width="100%" alt="AI engineering projects" />
 
 <a href="https://github.com/asherfarooq9-gif/fde-support-resolution-agent"><img src="./cards/repo-fde-support-resolution-agent.svg" width="32.5%" alt="fde-support-resolution-agent: support ticket agent where a human approves every refund, with audit log and dashboard" /></a>
@@ -71,6 +80,11 @@ No fake numbers. No "production ready" stickers. If a result comes from toy data
 
 | Project | In plain words | Honest status |
 |---|---|---|
+| [durable-invoice-automation](https://github.com/asherfarooq9-gif/durable-invoice-automation) | Pays supplier invoices step by step, with approvals. If a server crashes halfway, no invoice is lost or paid twice. | 300 made up invoices and a fake payment provider. 55 forced crashes, 0 lost, 0 paid twice. No real money. |
+| [fraud-stream-platform](https://github.com/asherfarooq9-gif/fraud-stream-platform) | Checks card payments for fraud as they arrive, and keeps one answer per payment even when it crashes. | Real anonymised payments, made up card ids. 6 forced crashes, 0 lost. Known gap: if Redis goes down, a payment sent again can get a different answer. Never deployed. |
+| [agent-flight-recorder](https://github.com/asherfarooq9-gif/agent-flight-recorder) | Records every step an AI agent takes, finds loops, and stops a release when the new version is worse. | The demo agent is a scripted program, not a real language model. The worse version was made worse on purpose. |
+| [model-canary-platform](https://github.com/asherfarooq9-gif/model-canary-platform) | Gives a new ML model to a few users first. Then it keeps the model or rolls it back by itself. | Real customer data, simulated traffic. Ran on a small test cluster in CI. The AWS setup is written but never launched. |
+| [lakehouse-feature-pipeline](https://github.com/asherfarooq9-gif/lakehouse-feature-pipeline) | Turns two years of messy shop sales into clean tables and model features, without peeking into the future. | Real sales, made up arrival dates and faults. All 1,067,371 rows accounted for. The model is only a little better than a simple rule. |
 | [fde-support-resolution-agent](https://github.com/asherfarooq9-gif/fde-support-resolution-agent) | A support agent for a fictional shop. It reads a refund ticket, checks the order and the rules, and proposes an answer. A human must approve before any money moves. Has an audit log and a review dashboard. | All data is made up. The AI step is a scripted stand in, so quality is not proven. Tests and CI pass. Never run on a real cloud. |
 | [rag-docqa-fastapi](https://github.com/asherfarooq9-gif/rag-docqa-fastapi) | Upload documents. Ask questions. Get answers with citations, or a clear "I don't know". | Tested offline with a fake model. The real OpenAI and Anthropic paths are written but not run yet. |
 | [multi-agent-langgraph-mcp](https://github.com/asherfarooq9-gif/multi-agent-langgraph-mcp) | A team of AI agents. A planner, some workers and a reviewer. One action writes data, and a human must approve it. | Tested with a scripted model, including attack and failure cases. Real models not run yet. |
