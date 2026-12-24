@@ -23,7 +23,7 @@ excuses: none
 
 ## My one rule
 
-Every repo starts with a **Status** box. It tells you three things.
+My five system projects, and a few others, have a **Status** section. It tells you three things.
 
 1. What I ran.
 2. What I did not run.
@@ -140,4 +140,4 @@ I also build apps and websites. Notchy is the one you can download today.
 
 [LinkedIn](https://www.linkedin.com/in/asher-farooq-8ba6b3454) · [GitHub](https://github.com/asherfarooq9-gif)
 
-If you are hiring a junior AI engineer, my repos are the best CV I have. Open one and read its Status box.
+If you are hiring a junior AI engineer, my repos are the best CV I have. Open one and see what it proves, and what it does not.
